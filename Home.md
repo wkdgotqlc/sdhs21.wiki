@@ -11,6 +11,7 @@ page_사대부고1
 
 * [위키피디아 정보](https://ko.wikipedia.org/wiki/%EC%A0%95%EB%B3%B4)
 * [SW 교육 포탈 EBS 이솦](https://www.ebssw.kr/)
+* [카에데하라 카즈하](https://namu.wiki/w/%EC%B9%B4%EC%97%90%EB%8D%B0%ED%95%98%EB%9D%BC%20%EC%B9%B4%EC%A6%88%ED%95%98)
 
 # 수업 자료들
 
